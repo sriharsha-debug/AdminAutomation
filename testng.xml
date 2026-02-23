@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="XAdmin Automation Suite">
+
+    <test name="All Tests">
+        <classes>
+            <class name="tests.LoginTests"/>
+            <class name="tests.SideMenuTests"/>
+            <class name="tests.TempleSearchTests"/>
+            <class name="tests.AddTempleTests"></class>
+        </classes>
+    </test>
+
+</suite>
+
+
